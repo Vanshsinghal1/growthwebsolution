@@ -15,21 +15,21 @@ const cases = [
   },
 
   {
-    title: "Wellness Hub",
+    title: "Apex Fitness",
     description:
-      "E-commerce and content platform for yoga and wellness instructors.",
-    tags: ["E-Commerce", "Mobile", "Content"],
-    metrics: "3x revenue growth in 6 months",
-    link: "#"
+     "A modern gym and fitness platform where users can explore workout programs, track their fitness progress, and get guidance for strength training, weight loss, and a healthier lifestyle.",
+    tags: ["Fitness", "Health", "Workout Tracking"],
+    metrics: "3x membership growth in 6 months",
+    link: "https://apex-fitness-demo.netlify.app/"
   },
 
   {
-    title: "Gym Connect",
+    title: "College Admission Managment System",
     description:
-      "Cross-platform mobile app for gym chains with real-time occupancy data.",
-    tags: ["Mobile App", "Real-time", "API"],
-    metrics: "10,000+ active users",
-    link: "#"
+      "A full-stack web application that streamlines the college admission process by allowing students to register, submit documents, pay admission fees, and receive a virtual ID card after successful verification.",
+    tags: ["Education", "Admission System", "Full Stack"],
+    metrics: "Reduced manual admission workload by 70%",
+    link: "https://admission-management-system-t5i6-croc3ep54.vercel.app/"
   },
 ];
 
